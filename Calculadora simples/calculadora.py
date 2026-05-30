@@ -21,7 +21,7 @@ elif operacao == '3':
     resultado = numero1 * numero2
     print(f"O resultado da multiplicação é: {resultado}")
 elif operacao == '4':
-    if numero2 != 0: # Verificando se o divisor não é zero para evitar erro de divisão por zero
+    if numero2 != 0: 
         resultado = numero1 / numero2
         print(f"O resultado da divisão é: {resultado}")
     else:
