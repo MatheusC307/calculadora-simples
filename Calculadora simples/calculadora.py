@@ -3,7 +3,7 @@ print("Bem-vindo a Calculadora Simples!")
 numero1 = float(input("Digite o primeiro número: "))
 numero2 = float(input("Digite o segundo número: "))
 
-# Exibindo as opções de operações para o usuário
+# Exibindo as opções de operações para o usuário!!
 print("Escolha a operação:")
 print("1 - Adição")
 print("2 - Subtração")
@@ -22,7 +22,7 @@ elif operacao == '3':
     resultado = numero1 * numero2
     print(f"O resultado da multiplicação é: {resultado}")
 elif operacao == '4':
-    if numero2 != 0:
+    if numero2 != 0: # Verificando se o divisor não é zero para evitar erro de divisão por zero
         resultado = numero1 / numero2
         print(f"O resultado da divisão é: {resultado}")
     else:
