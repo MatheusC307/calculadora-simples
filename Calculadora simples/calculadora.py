@@ -25,6 +25,6 @@ elif operacao == '4':
         resultado = numero1 / numero2
         print(f"O resultado da divisão é: {resultado}")
     else:
-        print("Erro: Divisão por zero não é permitida!")
+        print("Divisão por zero não é permitida!")
 else:
-    print("Opção inválida!Escolha uma operação válida.")
+    print("Opção inválida! Escolha uma operação válida.")
