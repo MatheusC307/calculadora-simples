@@ -27,4 +27,4 @@ elif operacao == '4':
     else:
         print("Erro: Divisão por zero não é permitida!")
 else:
-    print("Opção inválida! Por favor, escolha uma operação válida.")
+    print("Opção inválida!Escolha uma operação válida.")
