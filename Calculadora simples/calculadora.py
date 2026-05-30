@@ -3,6 +3,7 @@ print("Bem-vindo a Calculadora Simples!")
 numero1 = float(input("Digite o primeiro número: "))
 numero2 = float(input("Digite o segundo número: "))
 
+# Exibindo as opções de operações para o usuário
 print("Escolha a operação:")
 print("1 - Adição")
 print("2 - Subtração")
