@@ -1,5 +1,4 @@
-# Calculadora Simples em Python
-print("Bem-vindo a Calculadora Simples!") 
+print("Bem-vindo a Calculadora Simples!")
 numero1 = float(input("Digite o primeiro número: "))
 numero2 = float(input("Digite o segundo número: "))
 
@@ -21,10 +20,10 @@ elif operacao == '3':
     resultado = numero1 * numero2
     print(f"O resultado da multiplicação é: {resultado}")
 elif operacao == '4':
-    if numero2 != 0: 
+    if numero2 != 0:
         resultado = numero1 / numero2
         print(f"O resultado da divisão é: {resultado}")
     else:
-        print("Divisão por zero não é permitida!")
+        print("Erro: Divisão por zero não é permitida.")
 else:
-    print("Opção inválida! Escolha uma operação válida.")
+    print("Operação inválida!")
